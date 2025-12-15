@@ -1,0 +1,14 @@
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\bin\Debug\net8.0\LINQ_metods.exe
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\bin\Debug\net8.0\LINQ_metods.deps.json
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\bin\Debug\net8.0\LINQ_metods.runtimeconfig.json
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\bin\Debug\net8.0\LINQ_metods.dll
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\bin\Debug\net8.0\LINQ_metods.pdb
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\obj\Debug\net8.0\LINQ_metods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\obj\Debug\net8.0\LINQ_metods.AssemblyInfoInputs.cache
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\obj\Debug\net8.0\LINQ_metods.AssemblyInfo.cs
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\obj\Debug\net8.0\LINQ_metods.csproj.CoreCompileInputs.cache
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\obj\Debug\net8.0\LINQ_metods.dll
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\obj\Debug\net8.0\refint\LINQ_metods.dll
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\obj\Debug\net8.0\LINQ_metods.pdb
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\obj\Debug\net8.0\LINQ_metods.genruntimeconfig.cache
+C:\Users\kosh\source\repos\LINQ_metods\LINQ_metods\obj\Debug\net8.0\ref\LINQ_metods.dll
